@@ -80,7 +80,9 @@ for ref in [
 
 # =================================================================== APPENDICES
 P("APPENDICES", "10_List")
-P(f"APPENDIX 1. Program source code (repository {REPO_URL}, commit {COMMIT})", "25_Appendix title")
+P("APPENDIX 1. Program source code", "25_Appendix title")
+P(f"Repository {REPO_URL}, commit {COMMIT}. The files below are all Python files of the repository except the "
+  "report builder (report/*.py).")
 files = subprocess.run(["git", "ls-files", "*.py"], cwd=ROOT, capture_output=True, text=True).stdout.split()
 for f in files:
     if f.startswith("report/"):

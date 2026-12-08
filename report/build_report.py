@@ -63,5 +63,17 @@ exec(open(os.path.join(HERE, "report_text.py"), encoding="utf-8").read())
 exec(open(os.path.join(HERE, "report_results.py"), encoding="utf-8").read())
 exec(open(os.path.join(HERE, "report_tail.py"), encoding="utf-8").read())
 
+# list appendix titles in the TOC (level 1) and drop the template's empty filler paragraphs after the TOC
+_pPr = d.styles["25_Appendix title"].element.get_or_add_pPr()
+for _e in _pPr.findall(qn("w:outlineLvl")):
+    _pPr.remove(_e)
+_ol = OxmlElement("w:outlineLvl"); _ol.set(qn("w:val"), "0"); _pPr.append(_ol)
+_ps = d.paragraphs
+_k = next(i for i, p in enumerate(_ps) if p.style.name == "10_List")  # LIST OF FIGURES
+_j = _k - 1  # paragraph carrying the section break
+for p in reversed(_ps[:_j]):
+    if p.text.strip() or p._p.xpath(".//w:fldChar|.//w:drawing|.//w:br|.//w:sectPr") or p.style.name.startswith("toc"):
+        break
+    p._p.getparent().remove(p._p)
 d.save(OUT)
 print("saved", OUT, "| figures", FIG[0], "| tables", TAB[0])
