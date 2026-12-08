@@ -1,0 +1,140 @@
+[
+ {
+  "val_regime": "N15_M07_F10",
+  "train_regimes": [
+   "N15_M01_F10",
+   "N15_M07_F04"
+  ],
+  "val_bearings": [
+   "K001",
+   "KA01",
+   "KA06",
+   "KA04",
+   "KA30",
+   "KI01",
+   "KI04",
+   "KI18"
+  ],
+  "train_bearings": [
+   "K002",
+   "K003",
+   "K004",
+   "KA03",
+   "KA05",
+   "KA08",
+   "KA09",
+   "KI03",
+   "KI05",
+   "KI08",
+   "KA15",
+   "KA22",
+   "KI14",
+   "KI16",
+   "KI21"
+  ],
+  "n_train": 74529,
+  "n_val": 9928,
+  "train_class_counts": [
+   14913,
+   29712,
+   29904
+  ],
+  "val_class_counts": [
+   1240,
+   4968,
+   3720
+  ]
+ },
+ {
+  "val_regime": "N15_M01_F10",
+  "train_regimes": [
+   "N15_M07_F10",
+   "N15_M07_F04"
+  ],
+  "val_bearings": [
+   "K002",
+   "KA03",
+   "KA08",
+   "KA15",
+   "KI03",
+   "KI08",
+   "KI14"
+  ],
+  "train_bearings": [
+   "K001",
+   "K003",
+   "K004",
+   "KA01",
+   "KA05",
+   "KA06",
+   "KA09",
+   "KI01",
+   "KI05",
+   "KA04",
+   "KA22",
+   "KA30",
+   "KI04",
+   "KI16",
+   "KI18",
+   "KI21"
+  ],
+  "n_train": 79541,
+  "n_val": 8634,
+  "train_class_counts": [
+   14899,
+   34795,
+   29847
+  ],
+  "val_class_counts": [
+   1250,
+   3658,
+   3726
+  ]
+ },
+ {
+  "val_regime": "N15_M07_F04",
+  "train_regimes": [
+   "N15_M07_F10",
+   "N15_M01_F10"
+  ],
+  "val_bearings": [
+   "K003",
+   "K004",
+   "KA05",
+   "KA09",
+   "KA22",
+   "KI05",
+   "KI16",
+   "KI21"
+  ],
+  "train_bearings": [
+   "K001",
+   "K002",
+   "KA01",
+   "KA03",
+   "KA06",
+   "KA08",
+   "KI01",
+   "KI03",
+   "KI08",
+   "KA04",
+   "KA15",
+   "KA30",
+   "KI04",
+   "KI14",
+   "KI18"
+  ],
+  "n_train": 74412,
+  "n_val": 9974,
+  "train_class_counts": [
+   9949,
+   34667,
+   29796
+  ],
+  "val_class_counts": [
+   2486,
+   3733,
+   3755
+  ]
+ }
+]

@@ -1,0 +1,86 @@
+===== stage tune 2026-12-08 23:42:02
+fold val=N15_M07_F10: train 74529 rows, val 9928 rows, val bearings ['K001', 'KA01', 'KA06', 'KA04', 'KA30', 'KI01', 'KI04', 'KI18']
+fold val=N15_M01_F10: train 79541 rows, val 8634 rows, val bearings ['K002', 'KA03', 'KA08', 'KA15', 'KI03', 'KI08', 'KI14']
+fold val=N15_M07_F04: train 74412 rows, val 9974 rows, val bearings ['K003', 'K004', 'KA05', 'KA09', 'KA22', 'KI05', 'KI16', 'KI21']
+REF {'C': 0.01} CV Macro-F1 0.4278  folds [0.342, 0.359, 0.583]
+REF {'C': 0.1} CV Macro-F1 0.4361  folds [0.384, 0.358, 0.567]
+REF {'C': 1.0} CV Macro-F1 0.4315  folds [0.385, 0.348, 0.562]
+REF {'C': 10.0} CV Macro-F1 0.4208  folds [0.379, 0.333, 0.551]
+REF done 8s
+A {'threshold': 0.3} CV Macro-F1 0.5318  folds [0.58, 0.356, 0.659]
+A {'threshold': 0.5} CV Macro-F1 0.5188  folds [0.532, 0.343, 0.681]
+A {'threshold': 0.7} CV Macro-F1 0.4116  folds [0.313, 0.379, 0.543]
+A done 64s
+Bayesian optimisation, Solution B (30 trials)
+  trial  0  score 0.5427  best 0.5427  {'k': 5, 'm': 3, 'n_estimators': 60, 'max_depth': 6, 'max_features': 0.24771566697607625, 'min_samples_leaf': 46}
+  trial  1  score 0.5826  best 0.5826  {'k': 5, 'm': 7, 'n_estimators': 186, 'max_depth': 47, 'max_features': 0.24843899515402898, 'min_samples_leaf': 1}
+  trial  2  score 0.5525  best 0.5826  {'k': 5, 'm': 3, 'n_estimators': 232, 'max_depth': 13, 'max_features': 0.26169009825796824, 'min_samples_leaf': 28}
+  trial  3  score 0.5861  best 0.5861  {'k': 3, 'm': 5, 'n_estimators': 57, 'max_depth': 11, 'max_features': 0.20777483611421646, 'min_samples_leaf': 33}
+  trial  4  score 0.5582  best 0.5861  {'k': 5, 'm': 5, 'n_estimators': 299, 'max_depth': 49, 'max_features': 0.21195175565459448, 'min_samples_leaf': 33}
+  trial  5  score 0.5619  best 0.5861  {'k': 5, 'm': 5, 'n_estimators': 84, 'max_depth': 37, 'max_features': 0.1670992102932032, 'min_samples_leaf': 16}
+  trial  6  score 0.5847  best 0.5861  {'k': 3, 'm': 7, 'n_estimators': 284, 'max_depth': 21, 'max_features': 0.18002835260433303, 'min_samples_leaf': 17}
+  trial  7  score 0.5816  best 0.5861  {'k': 5, 'm': 5, 'n_estimators': 148, 'max_depth': 45, 'max_features': 0.08360412618934632, 'min_samples_leaf': 32}
+  trial  8  score 0.5730  best 0.5861  {'k': 3, 'm': 5, 'n_estimators': 110, 'max_depth': 45, 'max_features': 0.050776624276876556, 'min_samples_leaf': 17}
+  trial  9  score 0.5866  best 0.5866  {'k': 3, 'm': 7, 'n_estimators': 108, 'max_depth': 44, 'max_features': 0.23709753330554145, 'min_samples_leaf': 20}
+  trial 10  score 0.5820  best 0.5866  {'k': 3, 'm': 5, 'n_estimators': 93, 'max_depth': 27, 'max_features': 0.2352983524223318, 'min_samples_leaf': 24}
+  trial 11  score 0.5835  best 0.5866  {'k': 3, 'm': 7, 'n_estimators': 269, 'max_depth': 14, 'max_features': 0.28638255323458184, 'min_samples_leaf': 39}
+  trial 12  score 0.5715  best 0.5866  {'k': 5, 'm': 7, 'n_estimators': 212, 'max_depth': 23, 'max_features': 0.23779261544943298, 'min_samples_leaf': 13}
+  trial 13  score 0.5958  best 0.5958  {'k': 3, 'm': 7, 'n_estimators': 126, 'max_depth': 43, 'max_features': 0.17388790991531758, 'min_samples_leaf': 2}
+  trial 14  score 0.5624  best 0.5958  {'k': 3, 'm': 7, 'n_estimators': 98, 'max_depth': 27, 'max_features': 0.07796758718634009, 'min_samples_leaf': 50}
+  trial 15  score 0.5912  best 0.5958  {'k': 3, 'm': 5, 'n_estimators': 152, 'max_depth': 19, 'max_features': 0.16986691871819407, 'min_samples_leaf': 6}
+  trial 16  score 0.5895  best 0.5958  {'k': 3, 'm': 7, 'n_estimators': 211, 'max_depth': 49, 'max_features': 0.29925854755527287, 'min_samples_leaf': 3}
+  trial 17  score 0.5552  best 0.5958  {'k': 5, 'm': 7, 'n_estimators': 98, 'max_depth': 16, 'max_features': 0.021029857999588942, 'min_samples_leaf': 47}
+  trial 18  score 0.5537  best 0.5958  {'k': 3, 'm': 3, 'n_estimators': 103, 'max_depth': 5, 'max_features': 0.16192707374832954, 'min_samples_leaf': 1}
+  trial 19  score 0.5856  best 0.5958  {'k': 3, 'm': 7, 'n_estimators': 54, 'max_depth': 37, 'max_features': 0.21352995011307535, 'min_samples_leaf': 13}
+  trial 20  score 0.5953  best 0.5958  {'k': 3, 'm': 7, 'n_estimators': 189, 'max_depth': 15, 'max_features': 0.16558418931790223, 'min_samples_leaf': 2}
+  trial 21  score 0.5386  best 0.5958  {'k': 5, 'm': 3, 'n_estimators': 157, 'max_depth': 36, 'max_features': 0.028097043802668586, 'min_samples_leaf': 32}
+  trial 22  score 0.5827  best 0.5958  {'k': 3, 'm': 7, 'n_estimators': 283, 'max_depth': 16, 'max_features': 0.2837852671830003, 'min_samples_leaf': 48}
+  trial 23  score 0.5718  best 0.5958  {'k': 5, 'm': 7, 'n_estimators': 169, 'max_depth': 23, 'max_features': 0.04579739872861563, 'min_samples_leaf': 6}
+  trial 24  score 0.5936  best 0.5958  {'k': 3, 'm': 3, 'n_estimators': 118, 'max_depth': 24, 'max_features': 0.2906510492177005, 'min_samples_leaf': 2}
+  trial 25  score 0.5913  best 0.5958  {'k': 3, 'm': 3, 'n_estimators': 217, 'max_depth': 27, 'max_features': 0.1787463134213856, 'min_samples_leaf': 3}
+  trial 26  score 0.5779  best 0.5958  {'k': 3, 'm': 3, 'n_estimators': 220, 'max_depth': 47, 'max_features': 0.2954919135983265, 'min_samples_leaf': 42}
+  trial 27  score 0.5908  best 0.5958  {'k': 3, 'm': 7, 'n_estimators': 253, 'max_depth': 16, 'max_features': 0.29817872682826335, 'min_samples_leaf': 3}
+  trial 28  score 0.5955  best 0.5958  {'k': 3, 'm': 3, 'n_estimators': 216, 'max_depth': 13, 'max_features': 0.2996899496990228, 'min_samples_leaf': 2}
+  trial 29  score 0.5980  best 0.5980  {'k': 3, 'm': 3, 'n_estimators': 209, 'max_depth': 18, 'max_features': 0.2791299919312634, 'min_samples_leaf': 1}
+B done 880s
+Bayesian optimisation, proposed PROP (30 trials, same budget)
+  trial  0  score 0.5384  best 0.5384  {'k': 5, 'm': 3, 'n_estimators': 60, 'max_depth': 6, 'max_features': 0.24771566697607625, 'min_samples_leaf': 46, 'band': 'bp', 'tol': 0.5}
+  trial  1  score 0.5867  best 0.5867  {'k': 5, 'm': 7, 'n_estimators': 254, 'max_depth': 5, 'max_features': 0.2600731974445194, 'min_samples_leaf': 3, 'band': 'bp', 'tol': 0.15}
+  trial  2  score 0.5692  best 0.5867  {'k': 5, 'm': 5, 'n_estimators': 125, 'max_depth': 24, 'max_features': 0.02792950792072963, 'min_samples_leaf': 7, 'band': 'bp', 'tol': 0.3}
+  trial  3  score 0.5771  best 0.5867  {'k': 5, 'm': 5, 'n_estimators': 299, 'max_depth': 49, 'max_features': 0.21195175565459448, 'min_samples_leaf': 33, 'band': 'bp', 'tol': 0.3}
+  trial  4  score 0.5856  best 0.5867  {'k': 3, 'm': 7, 'n_estimators': 181, 'max_depth': 19, 'max_features': 0.15603390047290092, 'min_samples_leaf': 45, 'band': 'bp', 'tol': 0.3}
+  trial  5  score 0.5606  best 0.5867  {'k': 5, 'm': 3, 'n_estimators': 199, 'max_depth': 20, 'max_features': 0.12965332014788514, 'min_samples_leaf': 45, 'band': 'full', 'tol': 0.3}
+  trial  6  score 0.6046  best 0.6046  {'k': 3, 'm': 7, 'n_estimators': 247, 'max_depth': 16, 'max_features': 0.26541558462699705, 'min_samples_leaf': 4, 'band': 'full', 'tol': 0.15}
+  trial  7  score 0.5831  best 0.6046  {'k': 3, 'm': 7, 'n_estimators': 108, 'max_depth': 7, 'max_features': 0.1332745151500279, 'min_samples_leaf': 11, 'band': 'full', 'tol': 0.3}
+  trial  8  score 0.6059  best 0.6059  {'k': 3, 'm': 3, 'n_estimators': 269, 'max_depth': 27, 'max_features': 0.26025199219578676, 'min_samples_leaf': 3, 'band': 'bp', 'tol': 0.5}
+  trial  9  score 0.6038  best 0.6059  {'k': 3, 'm': 7, 'n_estimators': 55, 'max_depth': 20, 'max_features': 0.05108603737898353, 'min_samples_leaf': 4, 'band': 'bp', 'tol': 0.15}
+  trial 10  score 0.5857  best 0.6059  {'k': 3, 'm': 7, 'n_estimators': 237, 'max_depth': 48, 'max_features': 0.15958393636004192, 'min_samples_leaf': 46, 'band': 'bp', 'tol': 0.5}
+  trial 11  score 0.6006  best 0.6059  {'k': 3, 'm': 7, 'n_estimators': 184, 'max_depth': 49, 'max_features': 0.28431103213524256, 'min_samples_leaf': 1, 'band': 'bp', 'tol': 0.15}
+  trial 12  score 0.5932  best 0.6059  {'k': 3, 'm': 3, 'n_estimators': 80, 'max_depth': 7, 'max_features': 0.16095079768119652, 'min_samples_leaf': 7, 'band': 'bp', 'tol': 0.15}
+  trial 13  score 0.5700  best 0.6059  {'k': 3, 'm': 3, 'n_estimators': 175, 'max_depth': 22, 'max_features': 0.12022110079033275, 'min_samples_leaf': 40, 'band': 'full', 'tol': 0.5}
+  trial 14  score 0.5276  best 0.6059  {'k': 3, 'm': 7, 'n_estimators': 297, 'max_depth': 5, 'max_features': 0.03867405804407284, 'min_samples_leaf': 12, 'band': 'full', 'tol': 0.3}
+  trial 15  score 0.5926  best 0.6059  {'k': 3, 'm': 3, 'n_estimators': 281, 'max_depth': 25, 'max_features': 0.2990404243528574, 'min_samples_leaf': 40, 'band': 'bp', 'tol': 0.15}
+  trial 16  score 0.5435  best 0.6059  {'k': 5, 'm': 3, 'n_estimators': 50, 'max_depth': 23, 'max_features': 0.02833535040438549, 'min_samples_leaf': 19, 'band': 'full', 'tol': 0.3}
+  trial 17  score 0.5915  best 0.6059  {'k': 3, 'm': 7, 'n_estimators': 72, 'max_depth': 42, 'max_features': 0.12943570126301732, 'min_samples_leaf': 31, 'band': 'bp', 'tol': 0.15}
+  trial 18  score 0.5964  best 0.6059  {'k': 3, 'm': 3, 'n_estimators': 216, 'max_depth': 44, 'max_features': 0.24357696099357123, 'min_samples_leaf': 36, 'band': 'full', 'tol': 0.3}
+  trial 19  score 0.6077  best 0.6077  {'k': 3, 'm': 7, 'n_estimators': 223, 'max_depth': 44, 'max_features': 0.19872985314628866, 'min_samples_leaf': 7, 'band': 'bp', 'tol': 0.15}
+  trial 20  score 0.6079  best 0.6079  {'k': 3, 'm': 7, 'n_estimators': 148, 'max_depth': 37, 'max_features': 0.22591361721752468, 'min_samples_leaf': 2, 'band': 'full', 'tol': 0.15}
+  trial 21  score 0.6055  best 0.6079  {'k': 3, 'm': 7, 'n_estimators': 238, 'max_depth': 16, 'max_features': 0.23298839345810615, 'min_samples_leaf': 13, 'band': 'bp', 'tol': 0.15}
+  trial 22  score 0.5758  best 0.6079  {'k': 5, 'm': 7, 'n_estimators': 274, 'max_depth': 9, 'max_features': 0.10428446275104132, 'min_samples_leaf': 9, 'band': 'bp', 'tol': 0.3}
+  trial 23  score 0.6055  best 0.6079  {'k': 3, 'm': 7, 'n_estimators': 163, 'max_depth': 16, 'max_features': 0.13311998478257261, 'min_samples_leaf': 5, 'band': 'bp', 'tol': 0.3}
+  trial 24  score 0.5691  best 0.6079  {'k': 3, 'm': 3, 'n_estimators': 76, 'max_depth': 6, 'max_features': 0.2938975915079506, 'min_samples_leaf': 4, 'band': 'full', 'tol': 0.5}
+  trial 25  score 0.5630  best 0.6079  {'k': 5, 'm': 3, 'n_estimators': 297, 'max_depth': 17, 'max_features': 0.2913959532709779, 'min_samples_leaf': 44, 'band': 'bp', 'tol': 0.3}
+  trial 26  score 0.5607  best 0.6079  {'k': 3, 'm': 3, 'n_estimators': 106, 'max_depth': 23, 'max_features': 0.02005406874863351, 'min_samples_leaf': 8, 'band': 'bp', 'tol': 0.5}
+  trial 27  score 0.5214  best 0.6079  {'k': 3, 'm': 7, 'n_estimators': 81, 'max_depth': 43, 'max_features': 0.029066593519130515, 'min_samples_leaf': 43, 'band': 'bp', 'tol': 0.15}
+  trial 28  score 0.6106  best 0.6106  {'k': 3, 'm': 7, 'n_estimators': 267, 'max_depth': 26, 'max_features': 0.23226450492645456, 'min_samples_leaf': 1, 'band': 'full', 'tol': 0.15}
+  trial 29  score 0.6031  best 0.6106  {'k': 3, 'm': 5, 'n_estimators': 293, 'max_depth': 25, 'max_features': 0.2986055564360653, 'min_samples_leaf': 3, 'band': 'bp', 'tol': 0.5}
+PROP done 1506s
+locked REF: {'C': 0.1}  CV Macro-F1 0.4361 worst 0.3576  T=5.361
+locked A: {'threshold': 0.3}  CV Macro-F1 0.5318 worst 0.3563  T=8.310
+locked B: {'k': 3, 'm': 3, 'n_estimators': 209, 'max_depth': 18, 'max_features': 0.2791299919312634, 'min_samples_leaf': 1}  CV Macro-F1 0.5980 worst 0.3634  T=5.973
+locked PROP: {'k': 3, 'm': 7, 'n_estimators': 267, 'max_depth': 26, 'max_features': 0.23226450492645456, 'min_samples_leaf': 1, 'band': 'full', 'tol': 0.15}  CV Macro-F1 0.6106 worst 0.3838  T=6.342
+locked B*: {'k': 3, 'm': 7, 'n_estimators': 267, 'max_depth': 26, 'max_features': 0.23226450492645456, 'min_samples_leaf': 1, 'band': 'full', 'tol': 0.15}  CV Macro-F1 0.5959 worst 0.3556  T=6.613
+locked B+ORD: {'k': 3, 'm': 7, 'n_estimators': 267, 'max_depth': 26, 'max_features': 0.23226450492645456, 'min_samples_leaf': 1, 'band': 'full', 'tol': 0.15}  CV Macro-F1 0.6007 worst 0.3601  T=6.565
+locked B+RMS: {'k': 3, 'm': 7, 'n_estimators': 267, 'max_depth': 26, 'max_features': 0.23226450492645456, 'min_samples_leaf': 1, 'band': 'full', 'tol': 0.15}  CV Macro-F1 0.5435 worst 0.3861  T=4.680
+locked PROP-N: {'k': 3, 'm': 7, 'n_estimators': 267, 'max_depth': 26, 'max_features': 0.23226450492645456, 'min_samples_leaf': 1, 'band': 'full', 'tol': 0.15}  CV Macro-F1 0.5485 worst 0.3752  T=5.845
+===== stage tune finished 2026-12-09 00:11:09

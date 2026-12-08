@@ -1,0 +1,8 @@
+# Paderborn data: licence CC BY-NC 4.0, about 5.4 GB compressed / 21 GB extracted -> download with README steps
+data/
+__pycache__/
+*.pyc
+results/experiments/pred_*.npz
+report/*.docx
+report/*.pdf
+~$*
