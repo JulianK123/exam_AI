@@ -266,7 +266,7 @@ def figures(res, tun, meta, y, P, pp, z):
         ax.set_title(title, fontsize=9)
         ax.set_ylim(0, 1.02)
         ax.grid(axis="y", alpha=.3)
-    axes[0].set_ylabel("Macro-F1 (bar: mean ± SD over 5 seeds; black: 95 % bearing bootstrap)")
+    axes[0].set_ylabel("Macro-F1")
     fig.tight_layout()
     fig.savefig(os.path.join(OUT, "fig_main_comparison.png"), dpi=150)
     plt.close(fig)
@@ -338,7 +338,7 @@ def figures(res, tun, meta, y, P, pp, z):
             d = np.load(os.path.join(C.CACHE_DIR, "vib", e["code"], f"{C.TEST_REGIME}_{e['code']}_{e['rep']}.npz"))
             s0 = e["win"] * C.WIN // 2
             x = d["vib"].astype(float)[s0:s0 + C.WIN][None]
-            E, orders = SF.order_envelope_spectrum(x, float(d["speed"]) / 60, "bp")
+            E, orders = SF.order_envelope_spectrum(x, float(d["speed"]) / 60, tun["best"]["PROP"]["band"])
             sel = orders < 16
             ax.plot(orders[sel], E[0, sel], color="k", lw=0.8)
             for h in (1, 2, 3):
