@@ -29,7 +29,7 @@ R = json.load(open(os.path.join(A, "summary.json")))
 TUN = json.load(open(os.path.join(ROOT, "results", "experiments", "tuning.json")))
 EXTRA = R["extra"]
 COMMIT = sys.argv[1] if len(sys.argv) > 1 else "UNKNOWN"
-REPO_URL = os.environ.get("REPO_URL", "https://github.com/<your-account>/paderborn-bearing-diagnosis")
+REPO_URL = os.environ.get("REPO_URL", "https://github.com/JulianK123/exam_AI")
 DOC_TITLE = "BEARING FAULT DIAGNOSIS UNDER OPERATING VARIATION WITH PADERBORN DATA: IMPLEMENTATION AND EVALUATION"
 DOC_TYPE = "Final Examination Theoretical Assignment"
 

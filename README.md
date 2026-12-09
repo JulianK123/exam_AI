@@ -2,6 +2,8 @@
 
 Final examination project, course *Intelligent Systems*, VILNIUS TECH, Julian Kruk (KTfmu-26).
 
+Repository: https://github.com/JulianK123/exam_AI
+
 Three-class diagnosis (healthy / outer-ring damage / inner-ring damage) from 64 ms vibration windows of the
 Paderborn University Bearing Data Center, evaluated on **bearings and an operating regime that are never seen
 during training or tuning**. Compared solutions:
