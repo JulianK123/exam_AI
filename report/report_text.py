@@ -58,7 +58,7 @@ H2("1.2. Changes made to the colloquium plan during implementation")
 P("Table 1 lists every place where the implemented study differs from the colloquium plan and the reason. "
   "Two changes correct errors in the colloquium (rows 1 and 2); they were found when the original papers were "
   "read in full during implementation. All changes were made before the test set was evaluated: the tuned "
-  "configurations were committed to the repository (commit 70a1b48) before the final runs.")
+  "configurations were committed to the repository (commit 179bc34) before the final runs.")
 TABLE("Changes from the colloquium plan",
       [["No.", "Colloquium plan", "Implemented", "Reason"],
        ["1", "Solution B described as compact time, frequency and envelope descriptors",

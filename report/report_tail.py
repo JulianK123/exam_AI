@@ -11,7 +11,7 @@ P(f"Repository: {REPO_URL}. The code in Appendix 1 corresponds to commit {COMMIT
   "models, 42 for tuning, 0 for the Bayesian optimiser, 999 for the label-permutation test, 2026 for the bootstrap "
   "and 42 for the random-split leakage test. Every stage appends to results/experiments/log.txt; tuning trials, "
   "locked configurations, predictions summary and figures are stored under results/. The tuned configurations "
-  "were committed (70a1b48) before the test set was evaluated.")
+  "were committed (179bc34) before the test set was evaluated.")
 H2("6.2. Use of AI tools")
 P("The AI coding assistant Claude Code (Anthropic, model Claude Opus 5.5) was used as a development assistant: it "
   "read the assignment and the colloquium plan, searched and read the papers, downloaded the data after my "
